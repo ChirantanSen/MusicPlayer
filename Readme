@@ -1,7 +1,8 @@
-# 🎧 Musiko.io — Spotify Style Music Player
+
+//My projects in app -> page.tsx//
 
 A modern, local music player built with **Next.js**, **React**, and **Material UI (MUI)**.  
-You can upload your own audio files, play them, mark favorites, restore deleted songs, and even toggle between **Grid** and **List** views — all while enjoying a sleek Spotify-inspired interface.
+You can upload your own audio files, play them, mark favorites, restore deleted songs, and even toggle between **Grid** and **List** views — all while enjoying a sleek interface.
 
 ---
 
