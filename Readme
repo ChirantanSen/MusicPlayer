@@ -1,0 +1,49 @@
+# 🎧 Musiko.io — Spotify Style Music Player
+
+A modern, local music player built with **Next.js**, **React**, and **Material UI (MUI)**.  
+You can upload your own audio files, play them, mark favorites, restore deleted songs, and even toggle between **Grid** and **List** views — all while enjoying a sleek Spotify-inspired interface.
+
+---
+
+## 🚀 Features
+
+- 🎵 **Upload and play audio files**
+- ❤️ **Add / remove favorites**
+- 🗑️ **Delete and restore songs**
+- ⏯️ **Play / Pause / Next / Previous controls**
+- 🕓 **Recently played history**
+- 🧾 **Rename track titles (double-click edit)**
+- 💾 **Automatic localStorage persistence**
+- 🌙 **Dark / Light theme toggle**
+- 🧱 **Switch between Grid View and List View**
+- 🧹 **Clear all deleted songs at once**
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|-----------|-------------|
+| Frontend | [Next.js](https://nextjs.org/) + [React](https://react.dev/) |
+| UI Library | [Material UI (MUI)](https://mui.com/) |
+| Icons | [MUI Icons](https://mui.com/material-ui/material-icons/) |
+| State Management | React Hooks (`useState`, `useEffect`, `useRef`) |
+| Styling | MUI `sx` Props + Responsive Grid |
+| Persistence | LocalStorage |
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone this repository:**
+   ```bash
+   git clone https://github.com/ChirantanSen/MusicPlayer.git
+   cd MusicPlayer
+
+2.Install dependencies:
+npm install
+# or
+yarn install
+
+http://localhost:3000
+

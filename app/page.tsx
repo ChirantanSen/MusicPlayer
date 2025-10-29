@@ -53,7 +53,7 @@ const isAudioFile = (file: File) =>
   file.type.startsWith("audio/") ||
   /\.(mp3|wav|ogg|m4a|flac)$/i.test(file.name);
 
-export default function SpotifyStyleMusicPlayer() {
+export default function MusicPlayer() {
   const [isClient, setIsClient] = useState(false);
   const [themeMode, setThemeMode] = useState<"dark" | "light">("dark");
   const [tracks, setTracks] = useState<Track[]>([]);
