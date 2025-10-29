@@ -69,10 +69,10 @@ export default function MusicPlayer() {
   const [editingId, setEditingId] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  // ✅ Client setup
+  // Client setup//
   useEffect(() => setIsClient(true), []);
 
-  // ✅ Load from localStorage
+  //  Load from localStorage//
   useEffect(() => {
     if (!isClient) return;
     const savedTheme = localStorage.getItem("themeMode");
@@ -86,7 +86,7 @@ export default function MusicPlayer() {
     if (savedHistory) setHistory(JSON.parse(savedHistory));
   }, [isClient]);
 
-  // ✅ Save everything
+  //  Save everything//
   useEffect(() => {
     if (isClient) localStorage.setItem("themeMode", themeMode);
   }, [themeMode]);
@@ -100,7 +100,7 @@ export default function MusicPlayer() {
     if (isClient) localStorage.setItem("recentHistory", JSON.stringify(history));
   }, [history]);
 
-  // ✅ Upload
+  // Upload//
   const handleFiles = (files: FileList | null) => {
     if (!files) return;
     const validTracks: Track[] = Array.from(files)
@@ -115,7 +115,7 @@ export default function MusicPlayer() {
     if (currentIndex === null && validTracks.length > 0) setCurrentIndex(0);
   };
 
-  // ✅ History
+  //  History//
   const addToHistory = (track: Track) => {
     const newItem: HistoryItem = {
       id: track.id,
@@ -125,7 +125,7 @@ export default function MusicPlayer() {
     setHistory((prev) => [newItem, ...prev.filter((h) => h.id !== track.id)].slice(0, 10));
   };
 
-  // ✅ Controls
+  //  Controls//
   const playIndex = (index: number) => {
     if (index < 0 || index >= tracks.length) return;
     setCurrentIndex(index);
@@ -195,7 +195,7 @@ export default function MusicPlayer() {
     setEditingId(null);
   };
 
-  // ✅ Audio handling
+  //  Audio handling//
   useEffect(() => {
     if (!isClient) return;
     const audio = audioRef.current;
